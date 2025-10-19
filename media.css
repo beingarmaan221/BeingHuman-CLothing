@@ -1,0 +1,253 @@
+/* .slider-1 {
+    width: 100%;
+    overflow: hidden;
+    position: relative;
+    background-color: #000;
+   
+  }
+  
+  .slides-1 {
+    display: flex;
+    width: 300%;
+    animation: slide-1 12s infinite;
+  }
+  
+  .slides-1 img {
+    width: 100vw;
+    height: 92vh;             
+    object-fit: cover;
+    object-position: top center; 
+    flex-shrink: 0;
+  } */
+
+  
+  /* Animation */
+  /* @keyframes slide-1 {
+    0%, 30% { transform: translateX(0); }
+    35%, 65% { transform: translateX(-100vw); }
+    70%, 100% { transform: translateX(-200vw); }
+  }
+   */
+  /* Responsive Tweaks */
+  @media (max-width: 1024px) {
+
+    .slides-1 img {
+      height: 85vh;
+      object-position: center top;
+    
+    }
+  }
+  
+  @media (max-width: 768px) {
+
+    slider{
+        display: none;
+    }
+    
+    .marvel-img{
+        display: none;
+    }
+    
+    .marvel-1-img{
+       
+        display: inline-block;
+    }
+      /* }
+        .slider-1{
+            display: block;
+        }
+    .slides-1 img {
+      height: 80vh;
+      object-position: center top;
+    } */
+   
+  }
+  
+  
+
+
+  
+
+
+  
+  @media (max-width: 480px) {
+.slider{
+    display: none;
+   
+}
+
+.marvel-img{
+    display: none;
+}
+
+.marvel-1-img{
+    display: inline-block!important;
+    margin-top: 12px !important;
+}
+/* 
+   .slides-1 img {
+    height: 100vh;
+    object-fit: cover;
+    object-position: center top; 
+  }  */
+
+    /* .slider-1{
+        display: block;
+    }
+    .slides-1 img {
+      height: 75vh;
+      object-position: center top;
+    } */
+.box1{
+    margin:1 0px ;
+}
+    .box1 p{
+       
+            white-space: nowrap;        /* next line me break hone se rokta hai */
+            overflow: hidden;           /* agar lamba text ho to chhupa dega */
+            text-overflow: ellipsis;    /* ... dikhayega agar text cut ho jaye */
+            width: 100%;                /* puri width le lega */
+            display: block;
+            font-size: 0.72rem;
+    }
+   
+    .CB{
+      display: none;
+    }
+.CB-1{
+  display: inline-block !important;
+}
+
+.video-section {
+  position: relative;
+  width: 100%;
+  height: 100vh; /* पूरा मोबाइल viewport cover करेगा */
+  overflow: hidden;
+  background: #000;
+}
+
+.video-section iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  border: none;
+  object-fit: cover;
+  transform: scale(1.6); /* zoom करके black bar हटाना */
+  transform-origin: center center;
+}
+footer {
+  padding-top: 20px;
+}
+
+.top-features {
+  gap: 15px;
+  display: flex;
+}
+
+.top-features .feature i {
+  font-size: 18px;
+ 
+}
+
+
+.top-features .feature p {
+  font-size: 12px;
+}
+
+.footer-main {
+  padding: 15px;
+  gap: 25px;
+}
+
+.footer-col h3,
+.footer-col h4 {
+  font-size: 13px;
+}
+
+.footer-col p,
+.footer-col ul li a {
+  font-size: 12px;
+}
+
+.social-icons a {
+  width: 30px;
+  height: 30px;
+}
+
+
+}
+
+
+
+
+
+
+
+  
+
+
+   
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  @media (max-width: 1024px) {
+    .top-features {
+      gap: 50px;
+    }
+  
+    .footer-main {
+      justify-content: center;
+      text-align: center;
+    }
+  
+    .footer-col {
+      flex: 1 1 40%;
+    }
+  
+    .email-input {
+      margin: 0 auto;
+    }
+  
+    .social-icons {
+      justify-content: center;
+    }
+  
+    .footer-bottom {
+      text-align: center;
+    }
+  }
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width: 360px) {
+    .search-box i{
+      display: none;
+    }
+}
